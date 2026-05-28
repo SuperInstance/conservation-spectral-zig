@@ -12,10 +12,27 @@ pub const conservation = @import("conservation.zig");
 pub const tracker = @import("tracker.zig");
 pub const fingerprint = @import("fingerprint.zig");
 
-// Convenience re-exports
-pub usingnamespace @import("graph.zig");
-pub usingnamespace @import("laplacian.zig");
-pub usingnamespace @import("eigen.zig");
-pub usingnamespace @import("conservation.zig");
-pub usingnamespace @import("tracker.zig");
-pub usingnamespace @import("fingerprint.zig");
+// Re-export key types for flat access (avoid usingnamespace deprecation)
+pub const TensionGraph = graph.TensionGraph;
+pub const GraphF64 = graph.GraphF64;
+pub const GraphF32 = graph.GraphF32;
+pub const LaplacianResult = laplacian.LaplacianResult;
+pub const LaplacianError = laplacian.LaplacianError;
+pub const buildLaplacian = laplacian.buildLaplacian;
+pub const simdDot = laplacian.simdDot;
+pub const simdMatvec = laplacian.simdMatvec;
+pub const simdNorm = laplacian.simdNorm;
+pub const EigenResult = eigen.EigenResult;
+pub const EigenError = eigen.EigenError;
+pub const powerIteration = eigen.powerIteration;
+pub const eigendecomposeLaplacian = eigen.eigendecomposeLaplacian;
+pub const ConservationRatio = conservation.ConservationRatio;
+pub const AnalysisReport = conservation.AnalysisReport;
+pub const conservationRatio = conservation.conservationRatio;
+pub const spectralGap = conservation.spectralGap;
+pub const cheegerConstant = conservation.cheegerConstant;
+pub const analyze = conservation.analyze;
+pub const Tracker = tracker.Tracker;
+pub const AnomalyLevel = tracker.AnomalyLevel;
+pub const fingerprintCompute = fingerprint.fingerprintCompute;
+pub const fingerprintCompare = fingerprint.fingerprintCompare;
