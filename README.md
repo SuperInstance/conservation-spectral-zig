@@ -82,3 +82,5 @@ zig build test   # Run all tests
 ## License
 
 MIT
+
+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem.
